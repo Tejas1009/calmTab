@@ -1,0 +1,20 @@
+[
+    {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1503264116251-35a269479413?w=1600&q=80",
+        "credit": "unsplash"
+    },
+    {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1600&q=80",
+        "credit": "unsplash"
+    },
+    {
+        "type": "gradient",
+        "src": "linear-gradient(120deg,#89f7fe 0%, #66a6ff 100%)"
+    },
+    {
+        "type": "gradient",
+        "src": "linear-gradient(120deg,#fbc2eb 0%, #a6c1ee 100%)"
+    }
+]

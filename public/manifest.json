@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Calm Tab by TR",
+  "version": "0.1.0",
+  "description": "A calm, focused new tab with a daily background, mantra, quote and local weather.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://api.openweathermap.org/*",
+    "https://ip-api.com/*",
+    "https://ipinfo.io/*"
+  ],
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "icons": {
+    "16": "icon-16.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icon-16.png",
+      "48": "icon-48.png",
+      "128": "icon-128.png"
+    },
+    "default_title": "Calm Tab by TR"
+  }
+}
